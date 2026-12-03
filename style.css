@@ -41,3 +41,5 @@
 .food-amount-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end}.food-amount-row>*{min-width:0}.food-amount-row input,.food-amount-row select,#foodReferenceAmount{box-sizing:border-box;min-width:0;max-width:100%;width:100%}#foodReference[hidden]{display:none}
 
 .barcode-view{position:relative;border-radius:14px;overflow:hidden;background:#10271f}.barcode-view video{display:block;width:100%;max-height:360px;min-height:200px;object-fit:contain}.barcode-guide{position:absolute;inset:9%;border:2px dashed #ffffffa0;border-radius:12px;pointer-events:none}#barcodeStatus{margin:12px 0;color:var(--green,#174c3c)}
+
+.picker-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:14px}.picker-tools button{min-width:0;min-height:48px;padding:12px 8px}
